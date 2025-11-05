@@ -1,0 +1,5 @@
+{
+  "name": "Game Mô Phỏng Vật Lý",
+  "description": "Một công cụ mô phỏng tương tác cao, chạy theo thời gian thực, tập trung vào các khái niệm Vật Lý Động học và Động lực học cơ bản. Giao diện là một chiếc ô tô di chuyển trên các mặt phẳng khác nhau, cho phép người dùng thay đổi các tham số và quan sát kết quả ngay lập tức.",
+  "requestFramePermissions": []
+}
